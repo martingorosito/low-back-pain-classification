@@ -1,0 +1,1201 @@
+model,fold,metric,value,features
+Logistic Regression,0,ROC AUC,0.8857142857142857,All 12 features
+Logistic Regression,1,ROC AUC,0.9476190476190476,All 12 features
+Logistic Regression,2,ROC AUC,0.9571428571428571,All 12 features
+Logistic Regression,3,ROC AUC,0.861904761904762,All 12 features
+Logistic Regression,4,ROC AUC,0.8095238095238095,All 12 features
+Logistic Regression,5,ROC AUC,0.9809523809523809,All 12 features
+Logistic Regression,6,ROC AUC,0.9952380952380953,All 12 features
+Logistic Regression,7,ROC AUC,0.9571428571428571,All 12 features
+Logistic Regression,8,ROC AUC,0.9047619047619047,All 12 features
+Logistic Regression,9,ROC AUC,0.8809523809523808,All 12 features
+Logistic Regression,10,ROC AUC,0.9285714285714286,All 12 features
+Logistic Regression,11,ROC AUC,0.9428571428571428,All 12 features
+Logistic Regression,12,ROC AUC,0.861904761904762,All 12 features
+Logistic Regression,13,ROC AUC,0.9476190476190476,All 12 features
+Logistic Regression,14,ROC AUC,0.9190476190476191,All 12 features
+Logistic Regression,15,ROC AUC,0.8761904761904762,All 12 features
+Logistic Regression,16,ROC AUC,0.9190476190476191,All 12 features
+Logistic Regression,17,ROC AUC,0.8952380952380953,All 12 features
+Logistic Regression,18,ROC AUC,0.9809523809523809,All 12 features
+Logistic Regression,19,ROC AUC,0.8761904761904762,All 12 features
+Logistic Regression,20,ROC AUC,0.9476190476190476,All 12 features
+Logistic Regression,21,ROC AUC,0.8809523809523809,All 12 features
+Logistic Regression,22,ROC AUC,0.9476190476190477,All 12 features
+Logistic Regression,23,ROC AUC,0.838095238095238,All 12 features
+Logistic Regression,24,ROC AUC,0.861904761904762,All 12 features
+Logistic Regression,25,ROC AUC,0.9571428571428572,All 12 features
+Logistic Regression,26,ROC AUC,0.9,All 12 features
+Logistic Regression,27,ROC AUC,0.9,All 12 features
+Logistic Regression,28,ROC AUC,0.9476190476190476,All 12 features
+Logistic Regression,29,ROC AUC,0.9904761904761905,All 12 features
+Logistic Regression,0,Balanced accuracy,0.8285714285714285,All 12 features
+Logistic Regression,1,Balanced accuracy,0.7261904761904762,All 12 features
+Logistic Regression,2,Balanced accuracy,0.8523809523809525,All 12 features
+Logistic Regression,3,Balanced accuracy,0.7309523809523809,All 12 features
+Logistic Regression,4,Balanced accuracy,0.7285714285714285,All 12 features
+Logistic Regression,5,Balanced accuracy,0.8761904761904762,All 12 features
+Logistic Regression,6,Balanced accuracy,0.9761904761904762,All 12 features
+Logistic Regression,7,Balanced accuracy,0.8523809523809525,All 12 features
+Logistic Regression,8,Balanced accuracy,0.8547619047619048,All 12 features
+Logistic Regression,9,Balanced accuracy,0.7285714285714285,All 12 features
+Logistic Regression,10,Balanced accuracy,0.8523809523809525,All 12 features
+Logistic Regression,11,Balanced accuracy,0.8261904761904761,All 12 features
+Logistic Regression,12,Balanced accuracy,0.8023809523809524,All 12 features
+Logistic Regression,13,Balanced accuracy,0.8761904761904762,All 12 features
+Logistic Regression,14,Balanced accuracy,0.8523809523809525,All 12 features
+Logistic Regression,15,Balanced accuracy,0.7547619047619047,All 12 features
+Logistic Regression,16,Balanced accuracy,0.8285714285714285,All 12 features
+Logistic Regression,17,Balanced accuracy,0.6785714285714286,All 12 features
+Logistic Regression,18,Balanced accuracy,0.9523809523809523,All 12 features
+Logistic Regression,19,Balanced accuracy,0.780952380952381,All 12 features
+Logistic Regression,20,Balanced accuracy,0.8523809523809525,All 12 features
+Logistic Regression,21,Balanced accuracy,0.7523809523809524,All 12 features
+Logistic Regression,22,Balanced accuracy,0.8261904761904761,All 12 features
+Logistic Regression,23,Balanced accuracy,0.7547619047619047,All 12 features
+Logistic Regression,24,Balanced accuracy,0.8309523809523809,All 12 features
+Logistic Regression,25,Balanced accuracy,0.9023809523809524,All 12 features
+Logistic Regression,26,Balanced accuracy,0.7547619047619047,All 12 features
+Logistic Regression,27,Balanced accuracy,0.6785714285714286,All 12 features
+Logistic Regression,28,Balanced accuracy,0.8785714285714286,All 12 features
+Logistic Regression,29,Balanced accuracy,0.9,All 12 features
+Logistic Regression,0,Sensitivity,0.8571428571428571,All 12 features
+Logistic Regression,1,Sensitivity,0.9523809523809523,All 12 features
+Logistic Regression,2,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,3,Sensitivity,0.7619047619047619,All 12 features
+Logistic Regression,4,Sensitivity,0.8571428571428571,All 12 features
+Logistic Regression,5,Sensitivity,0.9523809523809523,All 12 features
+Logistic Regression,6,Sensitivity,0.9523809523809523,All 12 features
+Logistic Regression,7,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,8,Sensitivity,0.8095238095238095,All 12 features
+Logistic Regression,9,Sensitivity,0.8571428571428571,All 12 features
+Logistic Regression,10,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,11,Sensitivity,0.9523809523809523,All 12 features
+Logistic Regression,12,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,13,Sensitivity,0.9523809523809523,All 12 features
+Logistic Regression,14,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,15,Sensitivity,0.8095238095238095,All 12 features
+Logistic Regression,16,Sensitivity,0.8571428571428571,All 12 features
+Logistic Regression,17,Sensitivity,0.8571428571428571,All 12 features
+Logistic Regression,18,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,19,Sensitivity,0.7619047619047619,All 12 features
+Logistic Regression,20,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,21,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,22,Sensitivity,0.9523809523809523,All 12 features
+Logistic Regression,23,Sensitivity,0.8095238095238095,All 12 features
+Logistic Regression,24,Sensitivity,0.7619047619047619,All 12 features
+Logistic Regression,25,Sensitivity,0.9047619047619048,All 12 features
+Logistic Regression,26,Sensitivity,0.8095238095238095,All 12 features
+Logistic Regression,27,Sensitivity,0.8571428571428571,All 12 features
+Logistic Regression,28,Sensitivity,0.8571428571428571,All 12 features
+Logistic Regression,29,Sensitivity,1.0,All 12 features
+Logistic Regression,0,Specificity,0.8,All 12 features
+Logistic Regression,1,Specificity,0.5,All 12 features
+Logistic Regression,2,Specificity,0.8,All 12 features
+Logistic Regression,3,Specificity,0.7,All 12 features
+Logistic Regression,4,Specificity,0.6,All 12 features
+Logistic Regression,5,Specificity,0.8,All 12 features
+Logistic Regression,6,Specificity,1.0,All 12 features
+Logistic Regression,7,Specificity,0.8,All 12 features
+Logistic Regression,8,Specificity,0.9,All 12 features
+Logistic Regression,9,Specificity,0.6,All 12 features
+Logistic Regression,10,Specificity,0.8,All 12 features
+Logistic Regression,11,Specificity,0.7,All 12 features
+Logistic Regression,12,Specificity,0.7,All 12 features
+Logistic Regression,13,Specificity,0.8,All 12 features
+Logistic Regression,14,Specificity,0.8,All 12 features
+Logistic Regression,15,Specificity,0.7,All 12 features
+Logistic Regression,16,Specificity,0.8,All 12 features
+Logistic Regression,17,Specificity,0.5,All 12 features
+Logistic Regression,18,Specificity,1.0,All 12 features
+Logistic Regression,19,Specificity,0.8,All 12 features
+Logistic Regression,20,Specificity,0.8,All 12 features
+Logistic Regression,21,Specificity,0.6,All 12 features
+Logistic Regression,22,Specificity,0.7,All 12 features
+Logistic Regression,23,Specificity,0.7,All 12 features
+Logistic Regression,24,Specificity,0.9,All 12 features
+Logistic Regression,25,Specificity,0.9,All 12 features
+Logistic Regression,26,Specificity,0.7,All 12 features
+Logistic Regression,27,Specificity,0.5,All 12 features
+Logistic Regression,28,Specificity,0.9,All 12 features
+Logistic Regression,29,Specificity,0.8,All 12 features
+Logistic Regression,0,F1,0.8780487804878049,All 12 features
+Logistic Regression,1,F1,0.8695652173913043,All 12 features
+Logistic Regression,2,F1,0.9047619047619048,All 12 features
+Logistic Regression,3,F1,0.8,All 12 features
+Logistic Regression,4,F1,0.8372093023255814,All 12 features
+Logistic Regression,5,F1,0.9302325581395349,All 12 features
+Logistic Regression,6,F1,0.975609756097561,All 12 features
+Logistic Regression,7,F1,0.9047619047619048,All 12 features
+Logistic Regression,8,F1,0.8717948717948718,All 12 features
+Logistic Regression,9,F1,0.8372093023255814,All 12 features
+Logistic Regression,10,F1,0.9047619047619048,All 12 features
+Logistic Regression,11,F1,0.9090909090909091,All 12 features
+Logistic Regression,12,F1,0.8837209302325582,All 12 features
+Logistic Regression,13,F1,0.9302325581395349,All 12 features
+Logistic Regression,14,F1,0.9047619047619048,All 12 features
+Logistic Regression,15,F1,0.8292682926829268,All 12 features
+Logistic Regression,16,F1,0.8780487804878049,All 12 features
+Logistic Regression,17,F1,0.8181818181818182,All 12 features
+Logistic Regression,18,F1,0.95,All 12 features
+Logistic Regression,19,F1,0.8205128205128205,All 12 features
+Logistic Regression,20,F1,0.9047619047619048,All 12 features
+Logistic Regression,21,F1,0.8636363636363636,All 12 features
+Logistic Regression,22,F1,0.9090909090909091,All 12 features
+Logistic Regression,23,F1,0.8292682926829268,All 12 features
+Logistic Regression,24,F1,0.8421052631578947,All 12 features
+Logistic Regression,25,F1,0.926829268292683,All 12 features
+Logistic Regression,26,F1,0.8292682926829268,All 12 features
+Logistic Regression,27,F1,0.8181818181818182,All 12 features
+Logistic Regression,28,F1,0.9,All 12 features
+Logistic Regression,29,F1,0.9545454545454546,All 12 features
+Random Forest,0,ROC AUC,0.9285714285714286,All 12 features
+Random Forest,1,ROC AUC,0.9238095238095237,All 12 features
+Random Forest,2,ROC AUC,0.9571428571428572,All 12 features
+Random Forest,3,ROC AUC,0.9,All 12 features
+Random Forest,4,ROC AUC,0.7666666666666666,All 12 features
+Random Forest,5,ROC AUC,0.9761904761904763,All 12 features
+Random Forest,6,ROC AUC,1.0,All 12 features
+Random Forest,7,ROC AUC,0.9285714285714286,All 12 features
+Random Forest,8,ROC AUC,0.9476190476190476,All 12 features
+Random Forest,9,ROC AUC,0.9190476190476191,All 12 features
+Random Forest,10,ROC AUC,0.8999999999999999,All 12 features
+Random Forest,11,ROC AUC,0.980952380952381,All 12 features
+Random Forest,12,ROC AUC,0.8809523809523809,All 12 features
+Random Forest,13,ROC AUC,0.8952380952380953,All 12 features
+Random Forest,14,ROC AUC,0.9333333333333333,All 12 features
+Random Forest,15,ROC AUC,0.8809523809523809,All 12 features
+Random Forest,16,ROC AUC,0.919047619047619,All 12 features
+Random Forest,17,ROC AUC,0.9238095238095239,All 12 features
+Random Forest,18,ROC AUC,0.9142857142857143,All 12 features
+Random Forest,19,ROC AUC,0.8761904761904762,All 12 features
+Random Forest,20,ROC AUC,0.8904761904761904,All 12 features
+Random Forest,21,ROC AUC,0.9,All 12 features
+Random Forest,22,ROC AUC,0.9904761904761905,All 12 features
+Random Forest,23,ROC AUC,0.7952380952380952,All 12 features
+Random Forest,24,ROC AUC,0.8952380952380953,All 12 features
+Random Forest,25,ROC AUC,0.9761904761904763,All 12 features
+Random Forest,26,ROC AUC,0.9095238095238095,All 12 features
+Random Forest,27,ROC AUC,0.9380952380952382,All 12 features
+Random Forest,28,ROC AUC,0.9333333333333332,All 12 features
+Random Forest,29,ROC AUC,0.9523809523809523,All 12 features
+Random Forest,0,Balanced accuracy,0.8047619047619048,All 12 features
+Random Forest,1,Balanced accuracy,0.7261904761904762,All 12 features
+Random Forest,2,Balanced accuracy,0.8523809523809525,All 12 features
+Random Forest,3,Balanced accuracy,0.8547619047619048,All 12 features
+Random Forest,4,Balanced accuracy,0.5809523809523809,All 12 features
+Random Forest,5,Balanced accuracy,0.8761904761904762,All 12 features
+Random Forest,6,Balanced accuracy,0.85,All 12 features
+Random Forest,7,Balanced accuracy,0.8547619047619048,All 12 features
+Random Forest,8,Balanced accuracy,0.8523809523809525,All 12 features
+Random Forest,9,Balanced accuracy,0.7023809523809523,All 12 features
+Random Forest,10,Balanced accuracy,0.8523809523809525,All 12 features
+Random Forest,11,Balanced accuracy,0.9261904761904762,All 12 features
+Random Forest,12,Balanced accuracy,0.7785714285714285,All 12 features
+Random Forest,13,Balanced accuracy,0.6785714285714286,All 12 features
+Random Forest,14,Balanced accuracy,0.7261904761904762,All 12 features
+Random Forest,15,Balanced accuracy,0.8047619047619048,All 12 features
+Random Forest,16,Balanced accuracy,0.8285714285714285,All 12 features
+Random Forest,17,Balanced accuracy,0.7523809523809524,All 12 features
+Random Forest,18,Balanced accuracy,0.7785714285714285,All 12 features
+Random Forest,19,Balanced accuracy,0.7047619047619047,All 12 features
+Random Forest,20,Balanced accuracy,0.8285714285714285,All 12 features
+Random Forest,21,Balanced accuracy,0.6285714285714286,All 12 features
+Random Forest,22,Balanced accuracy,0.85,All 12 features
+Random Forest,23,Balanced accuracy,0.6309523809523809,All 12 features
+Random Forest,24,Balanced accuracy,0.7547619047619047,All 12 features
+Random Forest,25,Balanced accuracy,0.9261904761904762,All 12 features
+Random Forest,26,Balanced accuracy,0.8261904761904761,All 12 features
+Random Forest,27,Balanced accuracy,0.8023809523809524,All 12 features
+Random Forest,28,Balanced accuracy,0.8285714285714285,All 12 features
+Random Forest,29,Balanced accuracy,0.7785714285714285,All 12 features
+Random Forest,0,Sensitivity,0.8095238095238095,All 12 features
+Random Forest,1,Sensitivity,0.9523809523809523,All 12 features
+Random Forest,2,Sensitivity,0.9047619047619048,All 12 features
+Random Forest,3,Sensitivity,0.8095238095238095,All 12 features
+Random Forest,4,Sensitivity,0.7619047619047619,All 12 features
+Random Forest,5,Sensitivity,0.9523809523809523,All 12 features
+Random Forest,6,Sensitivity,1.0,All 12 features
+Random Forest,7,Sensitivity,0.8095238095238095,All 12 features
+Random Forest,8,Sensitivity,0.9047619047619048,All 12 features
+Random Forest,9,Sensitivity,0.9047619047619048,All 12 features
+Random Forest,10,Sensitivity,0.9047619047619048,All 12 features
+Random Forest,11,Sensitivity,0.9523809523809523,All 12 features
+Random Forest,12,Sensitivity,0.8571428571428571,All 12 features
+Random Forest,13,Sensitivity,0.8571428571428571,All 12 features
+Random Forest,14,Sensitivity,0.9523809523809523,All 12 features
+Random Forest,15,Sensitivity,0.8095238095238095,All 12 features
+Random Forest,16,Sensitivity,0.8571428571428571,All 12 features
+Random Forest,17,Sensitivity,0.9047619047619048,All 12 features
+Random Forest,18,Sensitivity,0.8571428571428571,All 12 features
+Random Forest,19,Sensitivity,0.8095238095238095,All 12 features
+Random Forest,20,Sensitivity,0.8571428571428571,All 12 features
+Random Forest,21,Sensitivity,0.8571428571428571,All 12 features
+Random Forest,22,Sensitivity,1.0,All 12 features
+Random Forest,23,Sensitivity,0.7619047619047619,All 12 features
+Random Forest,24,Sensitivity,0.8095238095238095,All 12 features
+Random Forest,25,Sensitivity,0.9523809523809523,All 12 features
+Random Forest,26,Sensitivity,0.9523809523809523,All 12 features
+Random Forest,27,Sensitivity,0.9047619047619048,All 12 features
+Random Forest,28,Sensitivity,0.8571428571428571,All 12 features
+Random Forest,29,Sensitivity,0.8571428571428571,All 12 features
+Random Forest,0,Specificity,0.8,All 12 features
+Random Forest,1,Specificity,0.5,All 12 features
+Random Forest,2,Specificity,0.8,All 12 features
+Random Forest,3,Specificity,0.9,All 12 features
+Random Forest,4,Specificity,0.4,All 12 features
+Random Forest,5,Specificity,0.8,All 12 features
+Random Forest,6,Specificity,0.7,All 12 features
+Random Forest,7,Specificity,0.9,All 12 features
+Random Forest,8,Specificity,0.8,All 12 features
+Random Forest,9,Specificity,0.5,All 12 features
+Random Forest,10,Specificity,0.8,All 12 features
+Random Forest,11,Specificity,0.9,All 12 features
+Random Forest,12,Specificity,0.7,All 12 features
+Random Forest,13,Specificity,0.5,All 12 features
+Random Forest,14,Specificity,0.5,All 12 features
+Random Forest,15,Specificity,0.8,All 12 features
+Random Forest,16,Specificity,0.8,All 12 features
+Random Forest,17,Specificity,0.6,All 12 features
+Random Forest,18,Specificity,0.7,All 12 features
+Random Forest,19,Specificity,0.6,All 12 features
+Random Forest,20,Specificity,0.8,All 12 features
+Random Forest,21,Specificity,0.4,All 12 features
+Random Forest,22,Specificity,0.7,All 12 features
+Random Forest,23,Specificity,0.5,All 12 features
+Random Forest,24,Specificity,0.7,All 12 features
+Random Forest,25,Specificity,0.9,All 12 features
+Random Forest,26,Specificity,0.7,All 12 features
+Random Forest,27,Specificity,0.7,All 12 features
+Random Forest,28,Specificity,0.8,All 12 features
+Random Forest,29,Specificity,0.7,All 12 features
+Random Forest,0,F1,0.85,All 12 features
+Random Forest,1,F1,0.8695652173913043,All 12 features
+Random Forest,2,F1,0.9047619047619048,All 12 features
+Random Forest,3,F1,0.8717948717948718,All 12 features
+Random Forest,4,F1,0.7441860465116279,All 12 features
+Random Forest,5,F1,0.9302325581395349,All 12 features
+Random Forest,6,F1,0.9333333333333333,All 12 features
+Random Forest,7,F1,0.8717948717948718,All 12 features
+Random Forest,8,F1,0.9047619047619048,All 12 features
+Random Forest,9,F1,0.8444444444444444,All 12 features
+Random Forest,10,F1,0.9047619047619048,All 12 features
+Random Forest,11,F1,0.9523809523809523,All 12 features
+Random Forest,12,F1,0.8571428571428571,All 12 features
+Random Forest,13,F1,0.8181818181818182,All 12 features
+Random Forest,14,F1,0.8695652173913043,All 12 features
+Random Forest,15,F1,0.85,All 12 features
+Random Forest,16,F1,0.8780487804878049,All 12 features
+Random Forest,17,F1,0.8636363636363636,All 12 features
+Random Forest,18,F1,0.8571428571428571,All 12 features
+Random Forest,19,F1,0.8095238095238095,All 12 features
+Random Forest,20,F1,0.8780487804878049,All 12 features
+Random Forest,21,F1,0.8,All 12 features
+Random Forest,22,F1,0.9333333333333333,All 12 features
+Random Forest,23,F1,0.7619047619047619,All 12 features
+Random Forest,24,F1,0.8292682926829268,All 12 features
+Random Forest,25,F1,0.9523809523809523,All 12 features
+Random Forest,26,F1,0.9090909090909091,All 12 features
+Random Forest,27,F1,0.8837209302325582,All 12 features
+Random Forest,28,F1,0.8780487804878049,All 12 features
+Random Forest,29,F1,0.8571428571428571,All 12 features
+MLP (scikit-learn),0,ROC AUC,0.9,All 12 features
+MLP (scikit-learn),1,ROC AUC,0.9523809523809523,All 12 features
+MLP (scikit-learn),2,ROC AUC,0.9523809523809523,All 12 features
+MLP (scikit-learn),3,ROC AUC,0.9047619047619049,All 12 features
+MLP (scikit-learn),4,ROC AUC,0.8,All 12 features
+MLP (scikit-learn),5,ROC AUC,0.9571428571428571,All 12 features
+MLP (scikit-learn),6,ROC AUC,0.9857142857142858,All 12 features
+MLP (scikit-learn),7,ROC AUC,0.8952380952380952,All 12 features
+MLP (scikit-learn),8,ROC AUC,0.919047619047619,All 12 features
+MLP (scikit-learn),9,ROC AUC,0.9142857142857144,All 12 features
+MLP (scikit-learn),10,ROC AUC,0.8809523809523809,All 12 features
+MLP (scikit-learn),11,ROC AUC,0.9571428571428571,All 12 features
+MLP (scikit-learn),12,ROC AUC,0.8142857142857143,All 12 features
+MLP (scikit-learn),13,ROC AUC,0.8761904761904762,All 12 features
+MLP (scikit-learn),14,ROC AUC,0.9666666666666668,All 12 features
+MLP (scikit-learn),15,ROC AUC,0.8666666666666667,All 12 features
+MLP (scikit-learn),16,ROC AUC,0.9095238095238095,All 12 features
+MLP (scikit-learn),17,ROC AUC,0.9285714285714285,All 12 features
+MLP (scikit-learn),18,ROC AUC,0.9333333333333333,All 12 features
+MLP (scikit-learn),19,ROC AUC,0.8761904761904762,All 12 features
+MLP (scikit-learn),20,ROC AUC,0.8904761904761905,All 12 features
+MLP (scikit-learn),21,ROC AUC,0.8857142857142857,All 12 features
+MLP (scikit-learn),22,ROC AUC,0.9095238095238095,All 12 features
+MLP (scikit-learn),23,ROC AUC,0.7666666666666667,All 12 features
+MLP (scikit-learn),24,ROC AUC,0.8952380952380952,All 12 features
+MLP (scikit-learn),25,ROC AUC,0.9523809523809523,All 12 features
+MLP (scikit-learn),26,ROC AUC,0.9523809523809523,All 12 features
+MLP (scikit-learn),27,ROC AUC,0.8904761904761904,All 12 features
+MLP (scikit-learn),28,ROC AUC,0.9095238095238095,All 12 features
+MLP (scikit-learn),29,ROC AUC,0.9714285714285715,All 12 features
+MLP (scikit-learn),0,Balanced accuracy,0.7309523809523809,All 12 features
+MLP (scikit-learn),1,Balanced accuracy,0.7,All 12 features
+MLP (scikit-learn),2,Balanced accuracy,0.9023809523809524,All 12 features
+MLP (scikit-learn),3,Balanced accuracy,0.8547619047619048,All 12 features
+MLP (scikit-learn),4,Balanced accuracy,0.6047619047619048,All 12 features
+MLP (scikit-learn),5,Balanced accuracy,0.8761904761904762,All 12 features
+MLP (scikit-learn),6,Balanced accuracy,0.9023809523809524,All 12 features
+MLP (scikit-learn),7,Balanced accuracy,0.7285714285714285,All 12 features
+MLP (scikit-learn),8,Balanced accuracy,0.7785714285714285,All 12 features
+MLP (scikit-learn),9,Balanced accuracy,0.7023809523809523,All 12 features
+MLP (scikit-learn),10,Balanced accuracy,0.7309523809523809,All 12 features
+MLP (scikit-learn),11,Balanced accuracy,0.8261904761904761,All 12 features
+MLP (scikit-learn),12,Balanced accuracy,0.680952380952381,All 12 features
+MLP (scikit-learn),13,Balanced accuracy,0.7523809523809524,All 12 features
+MLP (scikit-learn),14,Balanced accuracy,0.9,All 12 features
+MLP (scikit-learn),15,Balanced accuracy,0.6523809523809524,All 12 features
+MLP (scikit-learn),16,Balanced accuracy,0.8523809523809525,All 12 features
+MLP (scikit-learn),17,Balanced accuracy,0.8261904761904761,All 12 features
+MLP (scikit-learn),18,Balanced accuracy,0.8047619047619048,All 12 features
+MLP (scikit-learn),19,Balanced accuracy,0.7047619047619047,All 12 features
+MLP (scikit-learn),20,Balanced accuracy,0.7785714285714285,All 12 features
+MLP (scikit-learn),21,Balanced accuracy,0.7047619047619047,All 12 features
+MLP (scikit-learn),22,Balanced accuracy,0.85,All 12 features
+MLP (scikit-learn),23,Balanced accuracy,0.7571428571428571,All 12 features
+MLP (scikit-learn),24,Balanced accuracy,0.8047619047619048,All 12 features
+MLP (scikit-learn),25,Balanced accuracy,0.8761904761904762,All 12 features
+MLP (scikit-learn),26,Balanced accuracy,0.8761904761904762,All 12 features
+MLP (scikit-learn),27,Balanced accuracy,0.7285714285714285,All 12 features
+MLP (scikit-learn),28,Balanced accuracy,0.7785714285714285,All 12 features
+MLP (scikit-learn),29,Balanced accuracy,0.8761904761904762,All 12 features
+MLP (scikit-learn),0,Sensitivity,0.7619047619047619,All 12 features
+MLP (scikit-learn),1,Sensitivity,1.0,All 12 features
+MLP (scikit-learn),2,Sensitivity,0.9047619047619048,All 12 features
+MLP (scikit-learn),3,Sensitivity,0.8095238095238095,All 12 features
+MLP (scikit-learn),4,Sensitivity,0.8095238095238095,All 12 features
+MLP (scikit-learn),5,Sensitivity,0.9523809523809523,All 12 features
+MLP (scikit-learn),6,Sensitivity,0.9047619047619048,All 12 features
+MLP (scikit-learn),7,Sensitivity,0.8571428571428571,All 12 features
+MLP (scikit-learn),8,Sensitivity,0.8571428571428571,All 12 features
+MLP (scikit-learn),9,Sensitivity,0.9047619047619048,All 12 features
+MLP (scikit-learn),10,Sensitivity,0.7619047619047619,All 12 features
+MLP (scikit-learn),11,Sensitivity,0.9523809523809523,All 12 features
+MLP (scikit-learn),12,Sensitivity,0.7619047619047619,All 12 features
+MLP (scikit-learn),13,Sensitivity,0.9047619047619048,All 12 features
+MLP (scikit-learn),14,Sensitivity,1.0,All 12 features
+MLP (scikit-learn),15,Sensitivity,0.9047619047619048,All 12 features
+MLP (scikit-learn),16,Sensitivity,0.9047619047619048,All 12 features
+MLP (scikit-learn),17,Sensitivity,0.9523809523809523,All 12 features
+MLP (scikit-learn),18,Sensitivity,0.8095238095238095,All 12 features
+MLP (scikit-learn),19,Sensitivity,0.8095238095238095,All 12 features
+MLP (scikit-learn),20,Sensitivity,0.8571428571428571,All 12 features
+MLP (scikit-learn),21,Sensitivity,0.8095238095238095,All 12 features
+MLP (scikit-learn),22,Sensitivity,1.0,All 12 features
+MLP (scikit-learn),23,Sensitivity,0.7142857142857143,All 12 features
+MLP (scikit-learn),24,Sensitivity,0.8095238095238095,All 12 features
+MLP (scikit-learn),25,Sensitivity,0.9523809523809523,All 12 features
+MLP (scikit-learn),26,Sensitivity,0.9523809523809523,All 12 features
+MLP (scikit-learn),27,Sensitivity,0.8571428571428571,All 12 features
+MLP (scikit-learn),28,Sensitivity,0.8571428571428571,All 12 features
+MLP (scikit-learn),29,Sensitivity,0.9523809523809523,All 12 features
+MLP (scikit-learn),0,Specificity,0.7,All 12 features
+MLP (scikit-learn),1,Specificity,0.4,All 12 features
+MLP (scikit-learn),2,Specificity,0.9,All 12 features
+MLP (scikit-learn),3,Specificity,0.9,All 12 features
+MLP (scikit-learn),4,Specificity,0.4,All 12 features
+MLP (scikit-learn),5,Specificity,0.8,All 12 features
+MLP (scikit-learn),6,Specificity,0.9,All 12 features
+MLP (scikit-learn),7,Specificity,0.6,All 12 features
+MLP (scikit-learn),8,Specificity,0.7,All 12 features
+MLP (scikit-learn),9,Specificity,0.5,All 12 features
+MLP (scikit-learn),10,Specificity,0.7,All 12 features
+MLP (scikit-learn),11,Specificity,0.7,All 12 features
+MLP (scikit-learn),12,Specificity,0.6,All 12 features
+MLP (scikit-learn),13,Specificity,0.6,All 12 features
+MLP (scikit-learn),14,Specificity,0.8,All 12 features
+MLP (scikit-learn),15,Specificity,0.4,All 12 features
+MLP (scikit-learn),16,Specificity,0.8,All 12 features
+MLP (scikit-learn),17,Specificity,0.7,All 12 features
+MLP (scikit-learn),18,Specificity,0.8,All 12 features
+MLP (scikit-learn),19,Specificity,0.6,All 12 features
+MLP (scikit-learn),20,Specificity,0.7,All 12 features
+MLP (scikit-learn),21,Specificity,0.6,All 12 features
+MLP (scikit-learn),22,Specificity,0.7,All 12 features
+MLP (scikit-learn),23,Specificity,0.8,All 12 features
+MLP (scikit-learn),24,Specificity,0.8,All 12 features
+MLP (scikit-learn),25,Specificity,0.8,All 12 features
+MLP (scikit-learn),26,Specificity,0.8,All 12 features
+MLP (scikit-learn),27,Specificity,0.6,All 12 features
+MLP (scikit-learn),28,Specificity,0.7,All 12 features
+MLP (scikit-learn),29,Specificity,0.8,All 12 features
+MLP (scikit-learn),0,F1,0.8,All 12 features
+MLP (scikit-learn),1,F1,0.875,All 12 features
+MLP (scikit-learn),2,F1,0.926829268292683,All 12 features
+MLP (scikit-learn),3,F1,0.8717948717948718,All 12 features
+MLP (scikit-learn),4,F1,0.7727272727272727,All 12 features
+MLP (scikit-learn),5,F1,0.9302325581395349,All 12 features
+MLP (scikit-learn),6,F1,0.926829268292683,All 12 features
+MLP (scikit-learn),7,F1,0.8372093023255814,All 12 features
+MLP (scikit-learn),8,F1,0.8571428571428571,All 12 features
+MLP (scikit-learn),9,F1,0.8444444444444444,All 12 features
+MLP (scikit-learn),10,F1,0.8,All 12 features
+MLP (scikit-learn),11,F1,0.9090909090909091,All 12 features
+MLP (scikit-learn),12,F1,0.7804878048780488,All 12 features
+MLP (scikit-learn),13,F1,0.8636363636363636,All 12 features
+MLP (scikit-learn),14,F1,0.9545454545454546,All 12 features
+MLP (scikit-learn),15,F1,0.8260869565217391,All 12 features
+MLP (scikit-learn),16,F1,0.9047619047619048,All 12 features
+MLP (scikit-learn),17,F1,0.9090909090909091,All 12 features
+MLP (scikit-learn),18,F1,0.85,All 12 features
+MLP (scikit-learn),19,F1,0.8095238095238095,All 12 features
+MLP (scikit-learn),20,F1,0.8571428571428571,All 12 features
+MLP (scikit-learn),21,F1,0.8095238095238095,All 12 features
+MLP (scikit-learn),22,F1,0.9333333333333333,All 12 features
+MLP (scikit-learn),23,F1,0.7894736842105263,All 12 features
+MLP (scikit-learn),24,F1,0.85,All 12 features
+MLP (scikit-learn),25,F1,0.9302325581395349,All 12 features
+MLP (scikit-learn),26,F1,0.9302325581395349,All 12 features
+MLP (scikit-learn),27,F1,0.8372093023255814,All 12 features
+MLP (scikit-learn),28,F1,0.8571428571428571,All 12 features
+MLP (scikit-learn),29,F1,0.9302325581395349,All 12 features
+MLP (Keras),0,ROC AUC,0.8857142857142857,All 12 features
+MLP (Keras),1,ROC AUC,0.9,All 12 features
+MLP (Keras),2,ROC AUC,0.9142857142857143,All 12 features
+MLP (Keras),3,ROC AUC,0.8095238095238094,All 12 features
+MLP (Keras),4,ROC AUC,0.7761904761904762,All 12 features
+MLP (Keras),5,ROC AUC,0.9285714285714285,All 12 features
+MLP (Keras),6,ROC AUC,0.9333333333333333,All 12 features
+MLP (Keras),7,ROC AUC,0.7238095238095238,All 12 features
+MLP (Keras),8,ROC AUC,0.9,All 12 features
+MLP (Keras),9,ROC AUC,0.8333333333333334,All 12 features
+MLP (Keras),10,ROC AUC,0.8761904761904762,All 12 features
+MLP (Keras),11,ROC AUC,0.9666666666666668,All 12 features
+MLP (Keras),12,ROC AUC,0.7857142857142857,All 12 features
+MLP (Keras),13,ROC AUC,0.8857142857142857,All 12 features
+MLP (Keras),14,ROC AUC,0.8809523809523808,All 12 features
+MLP (Keras),15,ROC AUC,0.8047619047619047,All 12 features
+MLP (Keras),16,ROC AUC,0.9571428571428572,All 12 features
+MLP (Keras),17,ROC AUC,0.9285714285714286,All 12 features
+MLP (Keras),18,ROC AUC,0.9238095238095239,All 12 features
+MLP (Keras),19,ROC AUC,0.8619047619047618,All 12 features
+MLP (Keras),20,ROC AUC,0.9190476190476191,All 12 features
+MLP (Keras),21,ROC AUC,0.8238095238095239,All 12 features
+MLP (Keras),22,ROC AUC,0.9095238095238095,All 12 features
+MLP (Keras),23,ROC AUC,0.8095238095238095,All 12 features
+MLP (Keras),24,ROC AUC,0.8619047619047618,All 12 features
+MLP (Keras),25,ROC AUC,0.9142857142857143,All 12 features
+MLP (Keras),26,ROC AUC,0.9238095238095239,All 12 features
+MLP (Keras),27,ROC AUC,0.8571428571428572,All 12 features
+MLP (Keras),28,ROC AUC,0.8476190476190477,All 12 features
+MLP (Keras),29,ROC AUC,0.9666666666666668,All 12 features
+MLP (Keras),0,Balanced accuracy,0.8047619047619048,All 12 features
+MLP (Keras),1,Balanced accuracy,0.7261904761904762,All 12 features
+MLP (Keras),2,Balanced accuracy,0.8285714285714285,All 12 features
+MLP (Keras),3,Balanced accuracy,0.6333333333333333,All 12 features
+MLP (Keras),4,Balanced accuracy,0.7309523809523809,All 12 features
+MLP (Keras),5,Balanced accuracy,0.8023809523809524,All 12 features
+MLP (Keras),6,Balanced accuracy,0.8023809523809524,All 12 features
+MLP (Keras),7,Balanced accuracy,0.5,All 12 features
+MLP (Keras),8,Balanced accuracy,0.8309523809523809,All 12 features
+MLP (Keras),9,Balanced accuracy,0.6047619047619048,All 12 features
+MLP (Keras),10,Balanced accuracy,0.8285714285714285,All 12 features
+MLP (Keras),11,Balanced accuracy,0.8285714285714285,All 12 features
+MLP (Keras),12,Balanced accuracy,0.6571428571428571,All 12 features
+MLP (Keras),13,Balanced accuracy,0.8523809523809525,All 12 features
+MLP (Keras),14,Balanced accuracy,0.7047619047619047,All 12 features
+MLP (Keras),15,Balanced accuracy,0.6309523809523809,All 12 features
+MLP (Keras),16,Balanced accuracy,0.8761904761904762,All 12 features
+MLP (Keras),17,Balanced accuracy,0.85,All 12 features
+MLP (Keras),18,Balanced accuracy,0.7785714285714285,All 12 features
+MLP (Keras),19,Balanced accuracy,0.7071428571428571,All 12 features
+MLP (Keras),20,Balanced accuracy,0.8261904761904761,All 12 features
+MLP (Keras),21,Balanced accuracy,0.7547619047619047,All 12 features
+MLP (Keras),22,Balanced accuracy,0.8023809523809524,All 12 features
+MLP (Keras),23,Balanced accuracy,0.6595238095238095,All 12 features
+MLP (Keras),24,Balanced accuracy,0.8047619047619048,All 12 features
+MLP (Keras),25,Balanced accuracy,0.8261904761904761,All 12 features
+MLP (Keras),26,Balanced accuracy,0.7285714285714285,All 12 features
+MLP (Keras),27,Balanced accuracy,0.7523809523809524,All 12 features
+MLP (Keras),28,Balanced accuracy,0.7785714285714285,All 12 features
+MLP (Keras),29,Balanced accuracy,0.9,All 12 features
+MLP (Keras),0,Sensitivity,0.8095238095238095,All 12 features
+MLP (Keras),1,Sensitivity,0.9523809523809523,All 12 features
+MLP (Keras),2,Sensitivity,0.8571428571428571,All 12 features
+MLP (Keras),3,Sensitivity,0.6666666666666666,All 12 features
+MLP (Keras),4,Sensitivity,0.7619047619047619,All 12 features
+MLP (Keras),5,Sensitivity,0.9047619047619048,All 12 features
+MLP (Keras),6,Sensitivity,0.9047619047619048,All 12 features
+MLP (Keras),7,Sensitivity,1.0,All 12 features
+MLP (Keras),8,Sensitivity,0.7619047619047619,All 12 features
+MLP (Keras),9,Sensitivity,0.8095238095238095,All 12 features
+MLP (Keras),10,Sensitivity,0.8571428571428571,All 12 features
+MLP (Keras),11,Sensitivity,0.8571428571428571,All 12 features
+MLP (Keras),12,Sensitivity,0.7142857142857143,All 12 features
+MLP (Keras),13,Sensitivity,0.9047619047619048,All 12 features
+MLP (Keras),14,Sensitivity,0.8095238095238095,All 12 features
+MLP (Keras),15,Sensitivity,0.7619047619047619,All 12 features
+MLP (Keras),16,Sensitivity,0.9523809523809523,All 12 features
+MLP (Keras),17,Sensitivity,1.0,All 12 features
+MLP (Keras),18,Sensitivity,0.8571428571428571,All 12 features
+MLP (Keras),19,Sensitivity,0.7142857142857143,All 12 features
+MLP (Keras),20,Sensitivity,0.9523809523809523,All 12 features
+MLP (Keras),21,Sensitivity,0.8095238095238095,All 12 features
+MLP (Keras),22,Sensitivity,0.9047619047619048,All 12 features
+MLP (Keras),23,Sensitivity,0.6190476190476191,All 12 features
+MLP (Keras),24,Sensitivity,0.8095238095238095,All 12 features
+MLP (Keras),25,Sensitivity,0.9523809523809523,All 12 features
+MLP (Keras),26,Sensitivity,0.8571428571428571,All 12 features
+MLP (Keras),27,Sensitivity,0.9047619047619048,All 12 features
+MLP (Keras),28,Sensitivity,0.8571428571428571,All 12 features
+MLP (Keras),29,Sensitivity,1.0,All 12 features
+MLP (Keras),0,Specificity,0.8,All 12 features
+MLP (Keras),1,Specificity,0.5,All 12 features
+MLP (Keras),2,Specificity,0.8,All 12 features
+MLP (Keras),3,Specificity,0.6,All 12 features
+MLP (Keras),4,Specificity,0.7,All 12 features
+MLP (Keras),5,Specificity,0.7,All 12 features
+MLP (Keras),6,Specificity,0.7,All 12 features
+MLP (Keras),7,Specificity,0.0,All 12 features
+MLP (Keras),8,Specificity,0.9,All 12 features
+MLP (Keras),9,Specificity,0.4,All 12 features
+MLP (Keras),10,Specificity,0.8,All 12 features
+MLP (Keras),11,Specificity,0.8,All 12 features
+MLP (Keras),12,Specificity,0.6,All 12 features
+MLP (Keras),13,Specificity,0.8,All 12 features
+MLP (Keras),14,Specificity,0.6,All 12 features
+MLP (Keras),15,Specificity,0.5,All 12 features
+MLP (Keras),16,Specificity,0.8,All 12 features
+MLP (Keras),17,Specificity,0.7,All 12 features
+MLP (Keras),18,Specificity,0.7,All 12 features
+MLP (Keras),19,Specificity,0.7,All 12 features
+MLP (Keras),20,Specificity,0.7,All 12 features
+MLP (Keras),21,Specificity,0.7,All 12 features
+MLP (Keras),22,Specificity,0.7,All 12 features
+MLP (Keras),23,Specificity,0.7,All 12 features
+MLP (Keras),24,Specificity,0.8,All 12 features
+MLP (Keras),25,Specificity,0.7,All 12 features
+MLP (Keras),26,Specificity,0.6,All 12 features
+MLP (Keras),27,Specificity,0.6,All 12 features
+MLP (Keras),28,Specificity,0.7,All 12 features
+MLP (Keras),29,Specificity,0.8,All 12 features
+MLP (Keras),0,F1,0.85,All 12 features
+MLP (Keras),1,F1,0.8695652173913043,All 12 features
+MLP (Keras),2,F1,0.8780487804878049,All 12 features
+MLP (Keras),3,F1,0.717948717948718,All 12 features
+MLP (Keras),4,F1,0.8,All 12 features
+MLP (Keras),5,F1,0.8837209302325582,All 12 features
+MLP (Keras),6,F1,0.8837209302325582,All 12 features
+MLP (Keras),7,F1,0.8076923076923077,All 12 features
+MLP (Keras),8,F1,0.8421052631578947,All 12 features
+MLP (Keras),9,F1,0.7727272727272727,All 12 features
+MLP (Keras),10,F1,0.8780487804878049,All 12 features
+MLP (Keras),11,F1,0.8780487804878049,All 12 features
+MLP (Keras),12,F1,0.75,All 12 features
+MLP (Keras),13,F1,0.9047619047619048,All 12 features
+MLP (Keras),14,F1,0.8095238095238095,All 12 features
+MLP (Keras),15,F1,0.7619047619047619,All 12 features
+MLP (Keras),16,F1,0.9302325581395349,All 12 features
+MLP (Keras),17,F1,0.9333333333333333,All 12 features
+MLP (Keras),18,F1,0.8571428571428571,All 12 features
+MLP (Keras),19,F1,0.7692307692307693,All 12 features
+MLP (Keras),20,F1,0.9090909090909091,All 12 features
+MLP (Keras),21,F1,0.8292682926829268,All 12 features
+MLP (Keras),22,F1,0.8837209302325582,All 12 features
+MLP (Keras),23,F1,0.7027027027027027,All 12 features
+MLP (Keras),24,F1,0.85,All 12 features
+MLP (Keras),25,F1,0.9090909090909091,All 12 features
+MLP (Keras),26,F1,0.8372093023255814,All 12 features
+MLP (Keras),27,F1,0.8636363636363636,All 12 features
+MLP (Keras),28,F1,0.8571428571428571,All 12 features
+MLP (Keras),29,F1,0.9545454545454546,All 12 features
+Logistic Regression,0,ROC AUC,0.9238095238095237,UCI 6 features
+Logistic Regression,1,ROC AUC,0.9619047619047619,UCI 6 features
+Logistic Regression,2,ROC AUC,0.9714285714285715,UCI 6 features
+Logistic Regression,3,ROC AUC,0.8714285714285714,UCI 6 features
+Logistic Regression,4,ROC AUC,0.8142857142857143,UCI 6 features
+Logistic Regression,5,ROC AUC,0.9714285714285714,UCI 6 features
+Logistic Regression,6,ROC AUC,0.9952380952380953,UCI 6 features
+Logistic Regression,7,ROC AUC,0.9619047619047618,UCI 6 features
+Logistic Regression,8,ROC AUC,0.9047619047619047,UCI 6 features
+Logistic Regression,9,ROC AUC,0.8857142857142856,UCI 6 features
+Logistic Regression,10,ROC AUC,0.9380952380952381,UCI 6 features
+Logistic Regression,11,ROC AUC,0.9428571428571428,UCI 6 features
+Logistic Regression,12,ROC AUC,0.8571428571428571,UCI 6 features
+Logistic Regression,13,ROC AUC,0.9476190476190476,UCI 6 features
+Logistic Regression,14,ROC AUC,0.9333333333333333,UCI 6 features
+Logistic Regression,15,ROC AUC,0.8809523809523809,UCI 6 features
+Logistic Regression,16,ROC AUC,0.9428571428571428,UCI 6 features
+Logistic Regression,17,ROC AUC,0.9,UCI 6 features
+Logistic Regression,18,ROC AUC,0.9809523809523809,UCI 6 features
+Logistic Regression,19,ROC AUC,0.9,UCI 6 features
+Logistic Regression,20,ROC AUC,0.9666666666666666,UCI 6 features
+Logistic Regression,21,ROC AUC,0.9,UCI 6 features
+Logistic Regression,22,ROC AUC,0.9476190476190476,UCI 6 features
+Logistic Regression,23,ROC AUC,0.8333333333333334,UCI 6 features
+Logistic Regression,24,ROC AUC,0.8714285714285714,UCI 6 features
+Logistic Regression,25,ROC AUC,0.9714285714285713,UCI 6 features
+Logistic Regression,26,ROC AUC,0.9333333333333333,UCI 6 features
+Logistic Regression,27,ROC AUC,0.9142857142857143,UCI 6 features
+Logistic Regression,28,ROC AUC,0.9476190476190476,UCI 6 features
+Logistic Regression,29,ROC AUC,0.9952380952380953,UCI 6 features
+Logistic Regression,0,Balanced accuracy,0.8285714285714285,UCI 6 features
+Logistic Regression,1,Balanced accuracy,0.7261904761904762,UCI 6 features
+Logistic Regression,2,Balanced accuracy,0.9023809523809524,UCI 6 features
+Logistic Regression,3,Balanced accuracy,0.7071428571428571,UCI 6 features
+Logistic Regression,4,Balanced accuracy,0.7285714285714285,UCI 6 features
+Logistic Regression,5,Balanced accuracy,0.8261904761904761,UCI 6 features
+Logistic Regression,6,Balanced accuracy,0.9761904761904762,UCI 6 features
+Logistic Regression,7,Balanced accuracy,0.8285714285714285,UCI 6 features
+Logistic Regression,8,Balanced accuracy,0.8547619047619048,UCI 6 features
+Logistic Regression,9,Balanced accuracy,0.7285714285714285,UCI 6 features
+Logistic Regression,10,Balanced accuracy,0.8523809523809525,UCI 6 features
+Logistic Regression,11,Balanced accuracy,0.8261904761904761,UCI 6 features
+Logistic Regression,12,Balanced accuracy,0.7785714285714285,UCI 6 features
+Logistic Regression,13,Balanced accuracy,0.8761904761904762,UCI 6 features
+Logistic Regression,14,Balanced accuracy,0.8523809523809525,UCI 6 features
+Logistic Regression,15,Balanced accuracy,0.7547619047619047,UCI 6 features
+Logistic Regression,16,Balanced accuracy,0.8285714285714285,UCI 6 features
+Logistic Regression,17,Balanced accuracy,0.6547619047619048,UCI 6 features
+Logistic Regression,18,Balanced accuracy,0.9523809523809523,UCI 6 features
+Logistic Regression,19,Balanced accuracy,0.780952380952381,UCI 6 features
+Logistic Regression,20,Balanced accuracy,0.8523809523809525,UCI 6 features
+Logistic Regression,21,Balanced accuracy,0.7523809523809524,UCI 6 features
+Logistic Regression,22,Balanced accuracy,0.8261904761904761,UCI 6 features
+Logistic Regression,23,Balanced accuracy,0.7309523809523809,UCI 6 features
+Logistic Regression,24,Balanced accuracy,0.8309523809523809,UCI 6 features
+Logistic Regression,25,Balanced accuracy,0.8785714285714286,UCI 6 features
+Logistic Regression,26,Balanced accuracy,0.8285714285714285,UCI 6 features
+Logistic Regression,27,Balanced accuracy,0.6785714285714286,UCI 6 features
+Logistic Regression,28,Balanced accuracy,0.8785714285714286,UCI 6 features
+Logistic Regression,29,Balanced accuracy,0.9,UCI 6 features
+Logistic Regression,0,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,1,Sensitivity,0.9523809523809523,UCI 6 features
+Logistic Regression,2,Sensitivity,0.9047619047619048,UCI 6 features
+Logistic Regression,3,Sensitivity,0.7142857142857143,UCI 6 features
+Logistic Regression,4,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,5,Sensitivity,0.9523809523809523,UCI 6 features
+Logistic Regression,6,Sensitivity,0.9523809523809523,UCI 6 features
+Logistic Regression,7,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,8,Sensitivity,0.8095238095238095,UCI 6 features
+Logistic Regression,9,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,10,Sensitivity,0.9047619047619048,UCI 6 features
+Logistic Regression,11,Sensitivity,0.9523809523809523,UCI 6 features
+Logistic Regression,12,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,13,Sensitivity,0.9523809523809523,UCI 6 features
+Logistic Regression,14,Sensitivity,0.9047619047619048,UCI 6 features
+Logistic Regression,15,Sensitivity,0.8095238095238095,UCI 6 features
+Logistic Regression,16,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,17,Sensitivity,0.8095238095238095,UCI 6 features
+Logistic Regression,18,Sensitivity,0.9047619047619048,UCI 6 features
+Logistic Regression,19,Sensitivity,0.7619047619047619,UCI 6 features
+Logistic Regression,20,Sensitivity,0.9047619047619048,UCI 6 features
+Logistic Regression,21,Sensitivity,0.9047619047619048,UCI 6 features
+Logistic Regression,22,Sensitivity,0.9523809523809523,UCI 6 features
+Logistic Regression,23,Sensitivity,0.7619047619047619,UCI 6 features
+Logistic Regression,24,Sensitivity,0.7619047619047619,UCI 6 features
+Logistic Regression,25,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,26,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,27,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,28,Sensitivity,0.8571428571428571,UCI 6 features
+Logistic Regression,29,Sensitivity,1.0,UCI 6 features
+Logistic Regression,0,Specificity,0.8,UCI 6 features
+Logistic Regression,1,Specificity,0.5,UCI 6 features
+Logistic Regression,2,Specificity,0.9,UCI 6 features
+Logistic Regression,3,Specificity,0.7,UCI 6 features
+Logistic Regression,4,Specificity,0.6,UCI 6 features
+Logistic Regression,5,Specificity,0.7,UCI 6 features
+Logistic Regression,6,Specificity,1.0,UCI 6 features
+Logistic Regression,7,Specificity,0.8,UCI 6 features
+Logistic Regression,8,Specificity,0.9,UCI 6 features
+Logistic Regression,9,Specificity,0.6,UCI 6 features
+Logistic Regression,10,Specificity,0.8,UCI 6 features
+Logistic Regression,11,Specificity,0.7,UCI 6 features
+Logistic Regression,12,Specificity,0.7,UCI 6 features
+Logistic Regression,13,Specificity,0.8,UCI 6 features
+Logistic Regression,14,Specificity,0.8,UCI 6 features
+Logistic Regression,15,Specificity,0.7,UCI 6 features
+Logistic Regression,16,Specificity,0.8,UCI 6 features
+Logistic Regression,17,Specificity,0.5,UCI 6 features
+Logistic Regression,18,Specificity,1.0,UCI 6 features
+Logistic Regression,19,Specificity,0.8,UCI 6 features
+Logistic Regression,20,Specificity,0.8,UCI 6 features
+Logistic Regression,21,Specificity,0.6,UCI 6 features
+Logistic Regression,22,Specificity,0.7,UCI 6 features
+Logistic Regression,23,Specificity,0.7,UCI 6 features
+Logistic Regression,24,Specificity,0.9,UCI 6 features
+Logistic Regression,25,Specificity,0.9,UCI 6 features
+Logistic Regression,26,Specificity,0.8,UCI 6 features
+Logistic Regression,27,Specificity,0.5,UCI 6 features
+Logistic Regression,28,Specificity,0.9,UCI 6 features
+Logistic Regression,29,Specificity,0.8,UCI 6 features
+Logistic Regression,0,F1,0.8780487804878049,UCI 6 features
+Logistic Regression,1,F1,0.8695652173913043,UCI 6 features
+Logistic Regression,2,F1,0.926829268292683,UCI 6 features
+Logistic Regression,3,F1,0.7692307692307693,UCI 6 features
+Logistic Regression,4,F1,0.8372093023255814,UCI 6 features
+Logistic Regression,5,F1,0.9090909090909091,UCI 6 features
+Logistic Regression,6,F1,0.975609756097561,UCI 6 features
+Logistic Regression,7,F1,0.8780487804878049,UCI 6 features
+Logistic Regression,8,F1,0.8717948717948718,UCI 6 features
+Logistic Regression,9,F1,0.8372093023255814,UCI 6 features
+Logistic Regression,10,F1,0.9047619047619048,UCI 6 features
+Logistic Regression,11,F1,0.9090909090909091,UCI 6 features
+Logistic Regression,12,F1,0.8571428571428571,UCI 6 features
+Logistic Regression,13,F1,0.9302325581395349,UCI 6 features
+Logistic Regression,14,F1,0.9047619047619048,UCI 6 features
+Logistic Regression,15,F1,0.8292682926829268,UCI 6 features
+Logistic Regression,16,F1,0.8780487804878049,UCI 6 features
+Logistic Regression,17,F1,0.7906976744186046,UCI 6 features
+Logistic Regression,18,F1,0.95,UCI 6 features
+Logistic Regression,19,F1,0.8205128205128205,UCI 6 features
+Logistic Regression,20,F1,0.9047619047619048,UCI 6 features
+Logistic Regression,21,F1,0.8636363636363636,UCI 6 features
+Logistic Regression,22,F1,0.9090909090909091,UCI 6 features
+Logistic Regression,23,F1,0.8,UCI 6 features
+Logistic Regression,24,F1,0.8421052631578947,UCI 6 features
+Logistic Regression,25,F1,0.9,UCI 6 features
+Logistic Regression,26,F1,0.8780487804878049,UCI 6 features
+Logistic Regression,27,F1,0.8181818181818182,UCI 6 features
+Logistic Regression,28,F1,0.9,UCI 6 features
+Logistic Regression,29,F1,0.9545454545454546,UCI 6 features
+Random Forest,0,ROC AUC,0.9380952380952381,UCI 6 features
+Random Forest,1,ROC AUC,0.9285714285714286,UCI 6 features
+Random Forest,2,ROC AUC,0.9523809523809523,UCI 6 features
+Random Forest,3,ROC AUC,0.9333333333333333,UCI 6 features
+Random Forest,4,ROC AUC,0.7761904761904762,UCI 6 features
+Random Forest,5,ROC AUC,0.976190476190476,UCI 6 features
+Random Forest,6,ROC AUC,0.9952380952380953,UCI 6 features
+Random Forest,7,ROC AUC,0.9428571428571428,UCI 6 features
+Random Forest,8,ROC AUC,0.9666666666666667,UCI 6 features
+Random Forest,9,ROC AUC,0.9142857142857143,UCI 6 features
+Random Forest,10,ROC AUC,0.9047619047619049,UCI 6 features
+Random Forest,11,ROC AUC,0.9857142857142858,UCI 6 features
+Random Forest,12,ROC AUC,0.9,UCI 6 features
+Random Forest,13,ROC AUC,0.9,UCI 6 features
+Random Forest,14,ROC AUC,0.9333333333333332,UCI 6 features
+Random Forest,15,ROC AUC,0.8952380952380952,UCI 6 features
+Random Forest,16,ROC AUC,0.9380952380952381,UCI 6 features
+Random Forest,17,ROC AUC,0.9285714285714286,UCI 6 features
+Random Forest,18,ROC AUC,0.9238095238095237,UCI 6 features
+Random Forest,19,ROC AUC,0.9095238095238095,UCI 6 features
+Random Forest,20,ROC AUC,0.9047619047619048,UCI 6 features
+Random Forest,21,ROC AUC,0.9142857142857143,UCI 6 features
+Random Forest,22,ROC AUC,0.9904761904761905,UCI 6 features
+Random Forest,23,ROC AUC,0.8142857142857143,UCI 6 features
+Random Forest,24,ROC AUC,0.9,UCI 6 features
+Random Forest,25,ROC AUC,0.9714285714285713,UCI 6 features
+Random Forest,26,ROC AUC,0.9095238095238096,UCI 6 features
+Random Forest,27,ROC AUC,0.9428571428571428,UCI 6 features
+Random Forest,28,ROC AUC,0.9285714285714285,UCI 6 features
+Random Forest,29,ROC AUC,0.9619047619047618,UCI 6 features
+Random Forest,0,Balanced accuracy,0.780952380952381,UCI 6 features
+Random Forest,1,Balanced accuracy,0.7,UCI 6 features
+Random Forest,2,Balanced accuracy,0.9523809523809523,UCI 6 features
+Random Forest,3,Balanced accuracy,0.8309523809523809,UCI 6 features
+Random Forest,4,Balanced accuracy,0.6285714285714286,UCI 6 features
+Random Forest,5,Balanced accuracy,0.8261904761904761,UCI 6 features
+Random Forest,6,Balanced accuracy,0.8,UCI 6 features
+Random Forest,7,Balanced accuracy,0.8547619047619048,UCI 6 features
+Random Forest,8,Balanced accuracy,0.9261904761904762,UCI 6 features
+Random Forest,9,Balanced accuracy,0.7261904761904762,UCI 6 features
+Random Forest,10,Balanced accuracy,0.8523809523809525,UCI 6 features
+Random Forest,11,Balanced accuracy,0.9,UCI 6 features
+Random Forest,12,Balanced accuracy,0.8285714285714285,UCI 6 features
+Random Forest,13,Balanced accuracy,0.7523809523809524,UCI 6 features
+Random Forest,14,Balanced accuracy,0.7761904761904761,UCI 6 features
+Random Forest,15,Balanced accuracy,0.8523809523809525,UCI 6 features
+Random Forest,16,Balanced accuracy,0.8761904761904762,UCI 6 features
+Random Forest,17,Balanced accuracy,0.7523809523809524,UCI 6 features
+Random Forest,18,Balanced accuracy,0.8285714285714285,UCI 6 features
+Random Forest,19,Balanced accuracy,0.8047619047619048,UCI 6 features
+Random Forest,20,Balanced accuracy,0.7285714285714285,UCI 6 features
+Random Forest,21,Balanced accuracy,0.7523809523809524,UCI 6 features
+Random Forest,22,Balanced accuracy,0.85,UCI 6 features
+Random Forest,23,Balanced accuracy,0.7047619047619047,UCI 6 features
+Random Forest,24,Balanced accuracy,0.7785714285714285,UCI 6 features
+Random Forest,25,Balanced accuracy,0.8761904761904762,UCI 6 features
+Random Forest,26,Balanced accuracy,0.8523809523809525,UCI 6 features
+Random Forest,27,Balanced accuracy,0.8261904761904761,UCI 6 features
+Random Forest,28,Balanced accuracy,0.8785714285714286,UCI 6 features
+Random Forest,29,Balanced accuracy,0.8261904761904761,UCI 6 features
+Random Forest,0,Sensitivity,0.7619047619047619,UCI 6 features
+Random Forest,1,Sensitivity,1.0,UCI 6 features
+Random Forest,2,Sensitivity,0.9047619047619048,UCI 6 features
+Random Forest,3,Sensitivity,0.7619047619047619,UCI 6 features
+Random Forest,4,Sensitivity,0.8571428571428571,UCI 6 features
+Random Forest,5,Sensitivity,0.9523809523809523,UCI 6 features
+Random Forest,6,Sensitivity,1.0,UCI 6 features
+Random Forest,7,Sensitivity,0.8095238095238095,UCI 6 features
+Random Forest,8,Sensitivity,0.9523809523809523,UCI 6 features
+Random Forest,9,Sensitivity,0.9523809523809523,UCI 6 features
+Random Forest,10,Sensitivity,0.9047619047619048,UCI 6 features
+Random Forest,11,Sensitivity,1.0,UCI 6 features
+Random Forest,12,Sensitivity,0.8571428571428571,UCI 6 features
+Random Forest,13,Sensitivity,0.9047619047619048,UCI 6 features
+Random Forest,14,Sensitivity,0.9523809523809523,UCI 6 features
+Random Forest,15,Sensitivity,0.9047619047619048,UCI 6 features
+Random Forest,16,Sensitivity,0.9523809523809523,UCI 6 features
+Random Forest,17,Sensitivity,0.9047619047619048,UCI 6 features
+Random Forest,18,Sensitivity,0.8571428571428571,UCI 6 features
+Random Forest,19,Sensitivity,0.8095238095238095,UCI 6 features
+Random Forest,20,Sensitivity,0.8571428571428571,UCI 6 features
+Random Forest,21,Sensitivity,0.9047619047619048,UCI 6 features
+Random Forest,22,Sensitivity,1.0,UCI 6 features
+Random Forest,23,Sensitivity,0.8095238095238095,UCI 6 features
+Random Forest,24,Sensitivity,0.8571428571428571,UCI 6 features
+Random Forest,25,Sensitivity,0.9523809523809523,UCI 6 features
+Random Forest,26,Sensitivity,0.9047619047619048,UCI 6 features
+Random Forest,27,Sensitivity,0.9523809523809523,UCI 6 features
+Random Forest,28,Sensitivity,0.8571428571428571,UCI 6 features
+Random Forest,29,Sensitivity,0.9523809523809523,UCI 6 features
+Random Forest,0,Specificity,0.8,UCI 6 features
+Random Forest,1,Specificity,0.4,UCI 6 features
+Random Forest,2,Specificity,1.0,UCI 6 features
+Random Forest,3,Specificity,0.9,UCI 6 features
+Random Forest,4,Specificity,0.4,UCI 6 features
+Random Forest,5,Specificity,0.7,UCI 6 features
+Random Forest,6,Specificity,0.6,UCI 6 features
+Random Forest,7,Specificity,0.9,UCI 6 features
+Random Forest,8,Specificity,0.9,UCI 6 features
+Random Forest,9,Specificity,0.5,UCI 6 features
+Random Forest,10,Specificity,0.8,UCI 6 features
+Random Forest,11,Specificity,0.8,UCI 6 features
+Random Forest,12,Specificity,0.8,UCI 6 features
+Random Forest,13,Specificity,0.6,UCI 6 features
+Random Forest,14,Specificity,0.6,UCI 6 features
+Random Forest,15,Specificity,0.8,UCI 6 features
+Random Forest,16,Specificity,0.8,UCI 6 features
+Random Forest,17,Specificity,0.6,UCI 6 features
+Random Forest,18,Specificity,0.8,UCI 6 features
+Random Forest,19,Specificity,0.8,UCI 6 features
+Random Forest,20,Specificity,0.6,UCI 6 features
+Random Forest,21,Specificity,0.6,UCI 6 features
+Random Forest,22,Specificity,0.7,UCI 6 features
+Random Forest,23,Specificity,0.6,UCI 6 features
+Random Forest,24,Specificity,0.7,UCI 6 features
+Random Forest,25,Specificity,0.8,UCI 6 features
+Random Forest,26,Specificity,0.8,UCI 6 features
+Random Forest,27,Specificity,0.7,UCI 6 features
+Random Forest,28,Specificity,0.9,UCI 6 features
+Random Forest,29,Specificity,0.7,UCI 6 features
+Random Forest,0,F1,0.8205128205128205,UCI 6 features
+Random Forest,1,F1,0.875,UCI 6 features
+Random Forest,2,F1,0.95,UCI 6 features
+Random Forest,3,F1,0.8421052631578947,UCI 6 features
+Random Forest,4,F1,0.8,UCI 6 features
+Random Forest,5,F1,0.9090909090909091,UCI 6 features
+Random Forest,6,F1,0.9130434782608695,UCI 6 features
+Random Forest,7,F1,0.8717948717948718,UCI 6 features
+Random Forest,8,F1,0.9523809523809523,UCI 6 features
+Random Forest,9,F1,0.8695652173913043,UCI 6 features
+Random Forest,10,F1,0.9047619047619048,UCI 6 features
+Random Forest,11,F1,0.9545454545454546,UCI 6 features
+Random Forest,12,F1,0.8780487804878049,UCI 6 features
+Random Forest,13,F1,0.8636363636363636,UCI 6 features
+Random Forest,14,F1,0.8888888888888888,UCI 6 features
+Random Forest,15,F1,0.9047619047619048,UCI 6 features
+Random Forest,16,F1,0.9302325581395349,UCI 6 features
+Random Forest,17,F1,0.8636363636363636,UCI 6 features
+Random Forest,18,F1,0.8780487804878049,UCI 6 features
+Random Forest,19,F1,0.85,UCI 6 features
+Random Forest,20,F1,0.8372093023255814,UCI 6 features
+Random Forest,21,F1,0.8636363636363636,UCI 6 features
+Random Forest,22,F1,0.9333333333333333,UCI 6 features
+Random Forest,23,F1,0.8095238095238095,UCI 6 features
+Random Forest,24,F1,0.8571428571428571,UCI 6 features
+Random Forest,25,F1,0.9302325581395349,UCI 6 features
+Random Forest,26,F1,0.9047619047619048,UCI 6 features
+Random Forest,27,F1,0.9090909090909091,UCI 6 features
+Random Forest,28,F1,0.9,UCI 6 features
+Random Forest,29,F1,0.9090909090909091,UCI 6 features
+MLP (scikit-learn),0,ROC AUC,0.9238095238095237,UCI 6 features
+MLP (scikit-learn),1,ROC AUC,0.9619047619047618,UCI 6 features
+MLP (scikit-learn),2,ROC AUC,0.9476190476190476,UCI 6 features
+MLP (scikit-learn),3,ROC AUC,0.9,UCI 6 features
+MLP (scikit-learn),4,ROC AUC,0.8047619047619048,UCI 6 features
+MLP (scikit-learn),5,ROC AUC,0.9714285714285713,UCI 6 features
+MLP (scikit-learn),6,ROC AUC,1.0,UCI 6 features
+MLP (scikit-learn),7,ROC AUC,0.9666666666666666,UCI 6 features
+MLP (scikit-learn),8,ROC AUC,0.9571428571428571,UCI 6 features
+MLP (scikit-learn),9,ROC AUC,0.919047619047619,UCI 6 features
+MLP (scikit-learn),10,ROC AUC,0.9333333333333333,UCI 6 features
+MLP (scikit-learn),11,ROC AUC,0.9666666666666666,UCI 6 features
+MLP (scikit-learn),12,ROC AUC,0.8714285714285714,UCI 6 features
+MLP (scikit-learn),13,ROC AUC,0.9380952380952381,UCI 6 features
+MLP (scikit-learn),14,ROC AUC,0.9666666666666666,UCI 6 features
+MLP (scikit-learn),15,ROC AUC,0.9095238095238095,UCI 6 features
+MLP (scikit-learn),16,ROC AUC,0.9428571428571428,UCI 6 features
+MLP (scikit-learn),17,ROC AUC,0.9142857142857143,UCI 6 features
+MLP (scikit-learn),18,ROC AUC,0.9428571428571428,UCI 6 features
+MLP (scikit-learn),19,ROC AUC,0.9238095238095239,UCI 6 features
+MLP (scikit-learn),20,ROC AUC,0.9619047619047618,UCI 6 features
+MLP (scikit-learn),21,ROC AUC,0.8809523809523809,UCI 6 features
+MLP (scikit-learn),22,ROC AUC,0.9523809523809523,UCI 6 features
+MLP (scikit-learn),23,ROC AUC,0.8142857142857143,UCI 6 features
+MLP (scikit-learn),24,ROC AUC,0.9142857142857144,UCI 6 features
+MLP (scikit-learn),25,ROC AUC,0.9714285714285715,UCI 6 features
+MLP (scikit-learn),26,ROC AUC,0.9523809523809524,UCI 6 features
+MLP (scikit-learn),27,ROC AUC,0.9142857142857143,UCI 6 features
+MLP (scikit-learn),28,ROC AUC,0.9333333333333332,UCI 6 features
+MLP (scikit-learn),29,ROC AUC,1.0,UCI 6 features
+MLP (scikit-learn),0,Balanced accuracy,0.8285714285714285,UCI 6 features
+MLP (scikit-learn),1,Balanced accuracy,0.75,UCI 6 features
+MLP (scikit-learn),2,Balanced accuracy,0.8285714285714285,UCI 6 features
+MLP (scikit-learn),3,Balanced accuracy,0.8071428571428572,UCI 6 features
+MLP (scikit-learn),4,Balanced accuracy,0.6785714285714286,UCI 6 features
+MLP (scikit-learn),5,Balanced accuracy,0.8523809523809525,UCI 6 features
+MLP (scikit-learn),6,Balanced accuracy,0.9761904761904762,UCI 6 features
+MLP (scikit-learn),7,Balanced accuracy,0.8785714285714286,UCI 6 features
+MLP (scikit-learn),8,Balanced accuracy,0.8547619047619048,UCI 6 features
+MLP (scikit-learn),9,Balanced accuracy,0.8023809523809524,UCI 6 features
+MLP (scikit-learn),10,Balanced accuracy,0.8523809523809525,UCI 6 features
+MLP (scikit-learn),11,Balanced accuracy,0.8761904761904762,UCI 6 features
+MLP (scikit-learn),12,Balanced accuracy,0.7547619047619047,UCI 6 features
+MLP (scikit-learn),13,Balanced accuracy,0.8023809523809524,UCI 6 features
+MLP (scikit-learn),14,Balanced accuracy,0.9261904761904762,UCI 6 features
+MLP (scikit-learn),15,Balanced accuracy,0.7785714285714285,UCI 6 features
+MLP (scikit-learn),16,Balanced accuracy,0.8285714285714285,UCI 6 features
+MLP (scikit-learn),17,Balanced accuracy,0.7285714285714285,UCI 6 features
+MLP (scikit-learn),18,Balanced accuracy,0.8547619047619048,UCI 6 features
+MLP (scikit-learn),19,Balanced accuracy,0.8547619047619048,UCI 6 features
+MLP (scikit-learn),20,Balanced accuracy,0.8785714285714286,UCI 6 features
+MLP (scikit-learn),21,Balanced accuracy,0.7285714285714285,UCI 6 features
+MLP (scikit-learn),22,Balanced accuracy,0.8761904761904762,UCI 6 features
+MLP (scikit-learn),23,Balanced accuracy,0.7571428571428571,UCI 6 features
+MLP (scikit-learn),24,Balanced accuracy,0.8047619047619048,UCI 6 features
+MLP (scikit-learn),25,Balanced accuracy,0.8785714285714286,UCI 6 features
+MLP (scikit-learn),26,Balanced accuracy,0.8761904761904762,UCI 6 features
+MLP (scikit-learn),27,Balanced accuracy,0.8023809523809524,UCI 6 features
+MLP (scikit-learn),28,Balanced accuracy,0.8523809523809525,UCI 6 features
+MLP (scikit-learn),29,Balanced accuracy,0.95,UCI 6 features
+MLP (scikit-learn),0,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),1,Sensitivity,1.0,UCI 6 features
+MLP (scikit-learn),2,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),3,Sensitivity,0.7142857142857143,UCI 6 features
+MLP (scikit-learn),4,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),5,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),6,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (scikit-learn),7,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),8,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (scikit-learn),9,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),10,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),11,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (scikit-learn),12,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (scikit-learn),13,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),14,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (scikit-learn),15,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),16,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),17,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),18,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (scikit-learn),19,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (scikit-learn),20,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),21,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),22,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (scikit-learn),23,Sensitivity,0.7142857142857143,UCI 6 features
+MLP (scikit-learn),24,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (scikit-learn),25,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),26,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (scikit-learn),27,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),28,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),29,Sensitivity,1.0,UCI 6 features
+MLP (scikit-learn),0,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),1,Specificity,0.5,UCI 6 features
+MLP (scikit-learn),2,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),3,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),4,Specificity,0.5,UCI 6 features
+MLP (scikit-learn),5,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),6,Specificity,1.0,UCI 6 features
+MLP (scikit-learn),7,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),8,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),9,Specificity,0.7,UCI 6 features
+MLP (scikit-learn),10,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),11,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),12,Specificity,0.7,UCI 6 features
+MLP (scikit-learn),13,Specificity,0.7,UCI 6 features
+MLP (scikit-learn),14,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),15,Specificity,0.7,UCI 6 features
+MLP (scikit-learn),16,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),17,Specificity,0.6,UCI 6 features
+MLP (scikit-learn),18,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),19,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),20,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),21,Specificity,0.6,UCI 6 features
+MLP (scikit-learn),22,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),23,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),24,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),25,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),26,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),27,Specificity,0.7,UCI 6 features
+MLP (scikit-learn),28,Specificity,0.8,UCI 6 features
+MLP (scikit-learn),29,Specificity,0.9,UCI 6 features
+MLP (scikit-learn),0,F1,0.8780487804878049,UCI 6 features
+MLP (scikit-learn),1,F1,0.8936170212765957,UCI 6 features
+MLP (scikit-learn),2,F1,0.8780487804878049,UCI 6 features
+MLP (scikit-learn),3,F1,0.8108108108108109,UCI 6 features
+MLP (scikit-learn),4,F1,0.8181818181818182,UCI 6 features
+MLP (scikit-learn),5,F1,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),6,F1,0.975609756097561,UCI 6 features
+MLP (scikit-learn),7,F1,0.9,UCI 6 features
+MLP (scikit-learn),8,F1,0.8717948717948718,UCI 6 features
+MLP (scikit-learn),9,F1,0.8837209302325582,UCI 6 features
+MLP (scikit-learn),10,F1,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),11,F1,0.9302325581395349,UCI 6 features
+MLP (scikit-learn),12,F1,0.8292682926829268,UCI 6 features
+MLP (scikit-learn),13,F1,0.8837209302325582,UCI 6 features
+MLP (scikit-learn),14,F1,0.9523809523809523,UCI 6 features
+MLP (scikit-learn),15,F1,0.8571428571428571,UCI 6 features
+MLP (scikit-learn),16,F1,0.8780487804878049,UCI 6 features
+MLP (scikit-learn),17,F1,0.8372093023255814,UCI 6 features
+MLP (scikit-learn),18,F1,0.8717948717948718,UCI 6 features
+MLP (scikit-learn),19,F1,0.8717948717948718,UCI 6 features
+MLP (scikit-learn),20,F1,0.9,UCI 6 features
+MLP (scikit-learn),21,F1,0.8372093023255814,UCI 6 features
+MLP (scikit-learn),22,F1,0.9302325581395349,UCI 6 features
+MLP (scikit-learn),23,F1,0.7894736842105263,UCI 6 features
+MLP (scikit-learn),24,F1,0.85,UCI 6 features
+MLP (scikit-learn),25,F1,0.9,UCI 6 features
+MLP (scikit-learn),26,F1,0.9302325581395349,UCI 6 features
+MLP (scikit-learn),27,F1,0.8837209302325582,UCI 6 features
+MLP (scikit-learn),28,F1,0.9047619047619048,UCI 6 features
+MLP (scikit-learn),29,F1,0.9767441860465116,UCI 6 features
+MLP (Keras),0,ROC AUC,0.8999999999999999,UCI 6 features
+MLP (Keras),1,ROC AUC,0.9571428571428572,UCI 6 features
+MLP (Keras),2,ROC AUC,0.9571428571428572,UCI 6 features
+MLP (Keras),3,ROC AUC,0.9,UCI 6 features
+MLP (Keras),4,ROC AUC,0.8428571428571429,UCI 6 features
+MLP (Keras),5,ROC AUC,0.9619047619047618,UCI 6 features
+MLP (Keras),6,ROC AUC,1.0,UCI 6 features
+MLP (Keras),7,ROC AUC,0.9380952380952381,UCI 6 features
+MLP (Keras),8,ROC AUC,0.9714285714285715,UCI 6 features
+MLP (Keras),9,ROC AUC,0.9238095238095237,UCI 6 features
+MLP (Keras),10,ROC AUC,0.942857142857143,UCI 6 features
+MLP (Keras),11,ROC AUC,0.9666666666666668,UCI 6 features
+MLP (Keras),12,ROC AUC,0.8476190476190477,UCI 6 features
+MLP (Keras),13,ROC AUC,0.9428571428571428,UCI 6 features
+MLP (Keras),14,ROC AUC,0.9761904761904763,UCI 6 features
+MLP (Keras),15,ROC AUC,0.9095238095238095,UCI 6 features
+MLP (Keras),16,ROC AUC,0.9666666666666666,UCI 6 features
+MLP (Keras),17,ROC AUC,0.9333333333333333,UCI 6 features
+MLP (Keras),18,ROC AUC,0.9238095238095239,UCI 6 features
+MLP (Keras),19,ROC AUC,0.9285714285714286,UCI 6 features
+MLP (Keras),20,ROC AUC,0.9380952380952381,UCI 6 features
+MLP (Keras),21,ROC AUC,0.8904761904761905,UCI 6 features
+MLP (Keras),22,ROC AUC,0.9523809523809523,UCI 6 features
+MLP (Keras),23,ROC AUC,0.8809523809523809,UCI 6 features
+MLP (Keras),24,ROC AUC,0.9380952380952381,UCI 6 features
+MLP (Keras),25,ROC AUC,0.9666666666666668,UCI 6 features
+MLP (Keras),26,ROC AUC,0.9523809523809524,UCI 6 features
+MLP (Keras),27,ROC AUC,0.8857142857142857,UCI 6 features
+MLP (Keras),28,ROC AUC,0.919047619047619,UCI 6 features
+MLP (Keras),29,ROC AUC,0.9952380952380953,UCI 6 features
+MLP (Keras),0,Balanced accuracy,0.8047619047619048,UCI 6 features
+MLP (Keras),1,Balanced accuracy,0.75,UCI 6 features
+MLP (Keras),2,Balanced accuracy,0.9285714285714286,UCI 6 features
+MLP (Keras),3,Balanced accuracy,0.8047619047619048,UCI 6 features
+MLP (Keras),4,Balanced accuracy,0.7523809523809524,UCI 6 features
+MLP (Keras),5,Balanced accuracy,0.8523809523809525,UCI 6 features
+MLP (Keras),6,Balanced accuracy,1.0,UCI 6 features
+MLP (Keras),7,Balanced accuracy,0.8785714285714286,UCI 6 features
+MLP (Keras),8,Balanced accuracy,0.8809523809523809,UCI 6 features
+MLP (Keras),9,Balanced accuracy,0.7261904761904762,UCI 6 features
+MLP (Keras),10,Balanced accuracy,0.8523809523809525,UCI 6 features
+MLP (Keras),11,Balanced accuracy,0.8761904761904762,UCI 6 features
+MLP (Keras),12,Balanced accuracy,0.7285714285714285,UCI 6 features
+MLP (Keras),13,Balanced accuracy,0.8761904761904762,UCI 6 features
+MLP (Keras),14,Balanced accuracy,0.9,UCI 6 features
+MLP (Keras),15,Balanced accuracy,0.8285714285714285,UCI 6 features
+MLP (Keras),16,Balanced accuracy,0.8523809523809525,UCI 6 features
+MLP (Keras),17,Balanced accuracy,0.7523809523809524,UCI 6 features
+MLP (Keras),18,Balanced accuracy,0.7547619047619047,UCI 6 features
+MLP (Keras),19,Balanced accuracy,0.8047619047619048,UCI 6 features
+MLP (Keras),20,Balanced accuracy,0.8285714285714285,UCI 6 features
+MLP (Keras),21,Balanced accuracy,0.7785714285714285,UCI 6 features
+MLP (Keras),22,Balanced accuracy,0.8761904761904762,UCI 6 features
+MLP (Keras),23,Balanced accuracy,0.7785714285714285,UCI 6 features
+MLP (Keras),24,Balanced accuracy,0.8785714285714286,UCI 6 features
+MLP (Keras),25,Balanced accuracy,0.9023809523809524,UCI 6 features
+MLP (Keras),26,Balanced accuracy,0.8761904761904762,UCI 6 features
+MLP (Keras),27,Balanced accuracy,0.8023809523809524,UCI 6 features
+MLP (Keras),28,Balanced accuracy,0.8523809523809525,UCI 6 features
+MLP (Keras),29,Balanced accuracy,0.9261904761904762,UCI 6 features
+MLP (Keras),0,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (Keras),1,Sensitivity,1.0,UCI 6 features
+MLP (Keras),2,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (Keras),3,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (Keras),4,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (Keras),5,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (Keras),6,Sensitivity,1.0,UCI 6 features
+MLP (Keras),7,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (Keras),8,Sensitivity,0.7619047619047619,UCI 6 features
+MLP (Keras),9,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (Keras),10,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (Keras),11,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (Keras),12,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (Keras),13,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (Keras),14,Sensitivity,1.0,UCI 6 features
+MLP (Keras),15,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (Keras),16,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (Keras),17,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (Keras),18,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (Keras),19,Sensitivity,0.8095238095238095,UCI 6 features
+MLP (Keras),20,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (Keras),21,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (Keras),22,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (Keras),23,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (Keras),24,Sensitivity,0.8571428571428571,UCI 6 features
+MLP (Keras),25,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (Keras),26,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (Keras),27,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (Keras),28,Sensitivity,0.9047619047619048,UCI 6 features
+MLP (Keras),29,Sensitivity,0.9523809523809523,UCI 6 features
+MLP (Keras),0,Specificity,0.8,UCI 6 features
+MLP (Keras),1,Specificity,0.5,UCI 6 features
+MLP (Keras),2,Specificity,1.0,UCI 6 features
+MLP (Keras),3,Specificity,0.8,UCI 6 features
+MLP (Keras),4,Specificity,0.6,UCI 6 features
+MLP (Keras),5,Specificity,0.8,UCI 6 features
+MLP (Keras),6,Specificity,1.0,UCI 6 features
+MLP (Keras),7,Specificity,0.9,UCI 6 features
+MLP (Keras),8,Specificity,1.0,UCI 6 features
+MLP (Keras),9,Specificity,0.5,UCI 6 features
+MLP (Keras),10,Specificity,0.8,UCI 6 features
+MLP (Keras),11,Specificity,0.8,UCI 6 features
+MLP (Keras),12,Specificity,0.6,UCI 6 features
+MLP (Keras),13,Specificity,0.8,UCI 6 features
+MLP (Keras),14,Specificity,0.8,UCI 6 features
+MLP (Keras),15,Specificity,0.8,UCI 6 features
+MLP (Keras),16,Specificity,0.8,UCI 6 features
+MLP (Keras),17,Specificity,0.6,UCI 6 features
+MLP (Keras),18,Specificity,0.7,UCI 6 features
+MLP (Keras),19,Specificity,0.8,UCI 6 features
+MLP (Keras),20,Specificity,0.8,UCI 6 features
+MLP (Keras),21,Specificity,0.7,UCI 6 features
+MLP (Keras),22,Specificity,0.8,UCI 6 features
+MLP (Keras),23,Specificity,0.7,UCI 6 features
+MLP (Keras),24,Specificity,0.9,UCI 6 features
+MLP (Keras),25,Specificity,0.9,UCI 6 features
+MLP (Keras),26,Specificity,0.8,UCI 6 features
+MLP (Keras),27,Specificity,0.7,UCI 6 features
+MLP (Keras),28,Specificity,0.8,UCI 6 features
+MLP (Keras),29,Specificity,0.9,UCI 6 features
+MLP (Keras),0,F1,0.85,UCI 6 features
+MLP (Keras),1,F1,0.8936170212765957,UCI 6 features
+MLP (Keras),2,F1,0.9230769230769231,UCI 6 features
+MLP (Keras),3,F1,0.85,UCI 6 features
+MLP (Keras),4,F1,0.8636363636363636,UCI 6 features
+MLP (Keras),5,F1,0.9047619047619048,UCI 6 features
+MLP (Keras),6,F1,1.0,UCI 6 features
+MLP (Keras),7,F1,0.9,UCI 6 features
+MLP (Keras),8,F1,0.8648648648648649,UCI 6 features
+MLP (Keras),9,F1,0.8695652173913043,UCI 6 features
+MLP (Keras),10,F1,0.9047619047619048,UCI 6 features
+MLP (Keras),11,F1,0.9302325581395349,UCI 6 features
+MLP (Keras),12,F1,0.8372093023255814,UCI 6 features
+MLP (Keras),13,F1,0.9302325581395349,UCI 6 features
+MLP (Keras),14,F1,0.9545454545454546,UCI 6 features
+MLP (Keras),15,F1,0.8780487804878049,UCI 6 features
+MLP (Keras),16,F1,0.9047619047619048,UCI 6 features
+MLP (Keras),17,F1,0.8636363636363636,UCI 6 features
+MLP (Keras),18,F1,0.8292682926829268,UCI 6 features
+MLP (Keras),19,F1,0.85,UCI 6 features
+MLP (Keras),20,F1,0.8780487804878049,UCI 6 features
+MLP (Keras),21,F1,0.8571428571428571,UCI 6 features
+MLP (Keras),22,F1,0.9302325581395349,UCI 6 features
+MLP (Keras),23,F1,0.8571428571428571,UCI 6 features
+MLP (Keras),24,F1,0.9,UCI 6 features
+MLP (Keras),25,F1,0.926829268292683,UCI 6 features
+MLP (Keras),26,F1,0.9302325581395349,UCI 6 features
+MLP (Keras),27,F1,0.8837209302325582,UCI 6 features
+MLP (Keras),28,F1,0.9047619047619048,UCI 6 features
+MLP (Keras),29,F1,0.9523809523809523,UCI 6 features

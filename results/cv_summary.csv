@@ -1,0 +1,9 @@
+features,model,ROC AUC,Balanced accuracy,Sensitivity,Specificity,F1
+All 12 features,Logistic Regression,0.917 ± 0.047,0.816 ± 0.075,0.879 ± 0.063,0.753 ± 0.133,0.881 ± 0.047
+All 12 features,Random Forest,0.918 ± 0.050,0.788 ± 0.085,0.879 ± 0.066,0.697 ± 0.150,0.869 ± 0.050
+All 12 features,MLP (scikit-learn),0.907 ± 0.050,0.785 ± 0.082,0.876 ± 0.079,0.693 ± 0.141,0.866 ± 0.054
+All 12 features,MLP (Keras),0.877 ± 0.060,0.760 ± 0.091,0.851 ± 0.098,0.670 ± 0.166,0.846 ± 0.063
+UCI 6 features,Logistic Regression,0.926 ± 0.047,0.814 ± 0.078,0.871 ± 0.069,0.757 ± 0.136,0.877 ± 0.050
+UCI 6 features,Random Forest,0.926 ± 0.046,0.811 ± 0.072,0.902 ± 0.068,0.720 ± 0.147,0.886 ± 0.041
+UCI 6 features,MLP (scikit-learn),0.932 ± 0.045,0.831 ± 0.067,0.875 ± 0.070,0.787 ± 0.122,0.884 ± 0.045
+UCI 6 features,MLP (Keras),0.934 ± 0.039,0.837 ± 0.066,0.894 ± 0.062,0.780 ± 0.130,0.894 ± 0.040

@@ -1,5 +1,7 @@
 # Low back pain classification
 
+[![tests](https://github.com/martingorosito/low-back-pain-classification/actions/workflows/tests.yml/badge.svg)](https://github.com/martingorosito/low-back-pain-classification/actions/workflows/tests.yml)
+
 Classifying patients as **Normal** or **Abnormal** from 12 measurements of the shape and orientation
 of the pelvis and spine, comparing a linear baseline, a random forest and the same small neural
 network built in scikit-learn and in Keras/TensorFlow, and explaining the predictions with SHAP.
